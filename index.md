@@ -74,6 +74,8 @@ sections:
             <p><i>Fake Magick for Real Girls</i>: a short story collection about the risks inherent in raising a family. Womanhood, girlhood, motherhood, and mind games recur, as do tricks, magic, calculation, manipulation and spooky things. The stories dramatise the difficulties of living in the present, and of being a loving parent in an atomised society. They explore what it means to be fake, and how trickery can be a necessary form of protection. At the heart of all the stories is the theme of desire: how much we are allowed to want.</p>
             
             <p><i>Time Only Goes One Way</i>: this novel follows a dissatisfied mother-of-two who at nineteen started a globally beloved children’s book series, and who now, aged 39, returns to the woods where she found her original inspiration, seeking a new story. A metatextual story for fans of Katie Kitamura’s <i>Audition</i>, Lisa Halliday’s <i>Asymmetry</i> and Ian McEwan’s <i>Atonement</i>, it plays with children’s literature, fairytale, autofiction, nature writing and true crime, exploring – and subverting – the trauma plot.</p>
+
+            <p>I am currently seeking representation.</p>
             
             <p>I'm currently writing an autofictional novel about monogamy.</p>
         </div>
