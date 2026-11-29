@@ -24,7 +24,10 @@
     {% include analytics.html %}
 </head>
 <body>
-<nav>
+<button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+    <span></span><span></span><span></span>
+</button>
+<nav id="site-nav" class="site-nav">
     <ul>
         {% for section in page.sections %}
         <li><a href="#{{ section.id }}">{{ section.name }}</a></li>
@@ -39,5 +42,37 @@
         <p>&copy; {{ 'now' | date: "%Y" }} Katy Whitehead. All rights reserved.</p>
     </div>
 </footer>
+<script>
+    // Phone menu: the ☰ button shows and hides the nav bar, which is otherwise
+    // hidden on small and touch screens
+    (function () {
+        var button = document.querySelector('.menu-toggle');
+        var nav = document.getElementById('site-nav');
+
+        function setOpen(open) {
+            nav.classList.toggle('is-open', open);
+            button.setAttribute('aria-expanded', open);
+            button.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        }
+
+        button.addEventListener('click', function () {
+            setOpen(!nav.classList.contains('is-open'));
+        });
+
+        // Close after choosing a section, tapping elsewhere, or pressing Escape
+        nav.addEventListener('click', function (event) {
+            if (event.target.closest('a')) setOpen(false);
+        });
+        document.addEventListener('click', function (event) {
+            if (!nav.contains(event.target) && !button.contains(event.target)) setOpen(false);
+        });
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+                setOpen(false);
+                button.focus();
+            }
+        });
+    })();
+</script>
 </body>
 </html>
