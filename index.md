@@ -49,9 +49,9 @@ sections:
         <div class="text-content">
             <h1>Writing</h1>
             
-            <p>My essays blend cultural criticism, personal memoir, and reflections on parenthood, contemporary entertainment and modern society.</p>
+            <p>My essays blend cultural criticism and personal memoir, with reflections on parenthood and contemporary entertainment, finding the strange in the everyday.</p>
 
-            <p>In fiction, I am particularly interested in the interplay between psychology, personality, and structural and systemic issues.</p>
+            <p>My fiction explores private psychology, obsessions and desires, asking who decides how much we are allowed to want.</p>
 
             <ul>
                 <li><a href="https://electricliterature.com/what-sally-rooneys-fiction-illuminates-about-real-life-marriage/">Watching Normal People</a> on Electric Literature (July 2026)</li>
