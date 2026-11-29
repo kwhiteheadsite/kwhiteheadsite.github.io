@@ -163,6 +163,7 @@ nav {
         color: $color-light;
         font-family: $font-body;
         font-size: 0.8rem;
+        line-height: 1.2;
         letter-spacing: 0.12em;
         text-transform: uppercase;
         cursor: pointer;
@@ -292,20 +293,19 @@ img {
         }
     }
 
-    // On phones and touch screens, show "← Home" as a small tab in the
-    // top-right corner, matching the home page's Menu tab, which sits at the
-    // top of the page and scrolls away with it
+    // On phones and touch screens, show a slim bar across the top of the page
+    // with "← Home" where the home page's Menu tab sits, matching its height
+    // and lettering. It scrolls away with the page
     @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
-        display: block;
+        display: flex;
+        justify-content: flex-end;
         position: absolute;
         top: 0;
-        right: 0;
-        left: auto;
-        width: auto;
+        left: 0;
+        width: 100%;
         z-index: 1001;
         margin: 0;
         padding: 0;
-        border-radius: 0 0 0 4px;
 
         a {
             display: block;
@@ -314,7 +314,7 @@ img {
             padding: calc(0.95rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 0.95rem 1.1rem;
             font-family: $font-body;
             font-size: 0.8rem;
-            line-height: normal;
+            line-height: 1.2;
             letter-spacing: 0.12em;
         }
     }
