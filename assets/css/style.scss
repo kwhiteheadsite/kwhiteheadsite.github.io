@@ -30,6 +30,11 @@ body {
     background-color: $color-light;
     overflow-x: hidden;
     width: 100%;
+    // The page runs behind the iPhone status bar and notch (viewport-fit=cover
+    // in the layout), so keep text clear of the notch when held sideways
+    box-sizing: border-box;
+    padding-left: env(safe-area-inset-left);
+    padding-right: env(safe-area-inset-right);
     position: relative;
 }
 
@@ -149,7 +154,9 @@ nav {
         top: 0;
         right: 0;
         z-index: 1001;
-        padding: 0.95rem 1.1rem;
+        // Stretch up behind the iPhone clock and battery so the tab stays tucked
+        // into the corner instead of showing page text scrolling above it
+        padding: calc(0.95rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 0.95rem 1.1rem;
         border: none;
         border-radius: 0 0 0 4px;
         background: $color-accent;
@@ -170,7 +177,7 @@ nav {
 @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
     .site-nav.is-open {
         display: block;
-        padding: 3.5rem 2rem 1.5rem;
+        padding: calc(3.5rem + env(safe-area-inset-top)) calc(2rem + env(safe-area-inset-right)) 1.5rem calc(2rem + env(safe-area-inset-left));
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
 
         ul {
@@ -277,6 +284,8 @@ img {
     @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
         display: block;
         position: absolute;
+        padding-top: calc(2rem + env(safe-area-inset-top));
+        padding-left: calc(2rem + env(safe-area-inset-left));
     }
 
     a {
@@ -356,6 +365,12 @@ img {
 // Stop the fixed nav covering section headings when jumping to them
 section {
     scroll-margin-top: 1.5rem;
+}
+
+// Start the first section below the iPhone status bar, which the page now
+// runs behind; its background still fills the space under the clock
+body > section:first-of-type {
+    padding-top: calc(4rem + env(safe-area-inset-top));
 }
 
 #home .intro {
