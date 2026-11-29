@@ -40,10 +40,6 @@ sections:
     <div class="section-content">
         <div class="text-content">
             <h1>Writing</h1>
-            
-            <p>My essays blend cultural criticism and personal memoir with reflections on parenthood and contemporary entertainment.</p>
-
-            <p>My fiction – novels and short stories – explores psychology, obsessions and desire.</p>
 
             <ul>
                 <li><a href="https://electricliterature.com/what-sally-rooneys-fiction-illuminates-about-real-life-marriage/">Watching Normal People</a> on Electric Literature (July 2026)</li>
