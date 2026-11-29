@@ -2,6 +2,7 @@
 layout: default
 title: A Quarter Tab of Loss
 permalink: /a-quarter-tab-of-loss/
+menu_button: false  # no phone menu button on this page
 sections:
   - id: a-quarter-tab-of-loss
     name: A Quarter Tab of Loss

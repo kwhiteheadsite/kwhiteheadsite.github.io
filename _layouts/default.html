@@ -24,9 +24,11 @@
     {% include analytics.html %}
 </head>
 <body>
+{% unless page.menu_button == false %}
 <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
     <span></span><span></span><span></span>
 </button>
+{% endunless %}
 <nav id="site-nav" class="site-nav">
     <ul>
         {% for section in page.sections %}
@@ -48,6 +50,7 @@
     (function () {
         var button = document.querySelector('.menu-toggle');
         var nav = document.getElementById('site-nav');
+        if (!button) return;
 
         function setOpen(open) {
             nav.classList.toggle('is-open', open);
