@@ -289,9 +289,11 @@ img {
     padding: 2rem;
     margin-bottom: 1rem;
 
-    // Unlike the main nav bar, keep the "← Home" link on phones and touch screens
+    // Unlike the main nav bar, keep the "← Home" link on phones and touch
+    // screens, but let it scroll away with the page instead of staying pinned
     @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
         display: block;
+        position: absolute;
     }
 
     a {
