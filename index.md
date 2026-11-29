@@ -51,7 +51,7 @@ sections:
             
             <p>My essays blend cultural criticism and personal memoir, with reflections on parenthood and contemporary entertainment, finding the strange in the everyday.</p>
 
-            <p>My fiction explores private psychology, obsessions and desires, asking who decides how much we are allowed to want.</p>
+            <p>My fiction – novels and short stories – explores private psychology, obsessions and desire, asking who decides how much we are allowed to want.</p>
 
             <ul>
                 <li><a href="https://electricliterature.com/what-sally-rooneys-fiction-illuminates-about-real-life-marriage/">Watching Normal People</a> on Electric Literature (July 2026)</li>
