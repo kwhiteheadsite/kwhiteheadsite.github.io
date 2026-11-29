@@ -293,9 +293,9 @@ img {
         }
     }
 
-    // On phones and touch screens, show a slim bar across the top of the page
-    // with "← Home" where the home page's Menu tab sits, matching its height
-    // and lettering. It scrolls away with the page
+    // On phones and touch screens, keep the full-width bar at its usual
+    // thickness, with "← Home" on the right in the same lettering as the home
+    // page's Menu tab. It scrolls away with the page
     @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
         display: flex;
         justify-content: flex-end;
@@ -303,15 +303,18 @@ img {
         top: 0;
         left: 0;
         width: 100%;
+        // Same thickness as the desktop bar, plus room for the iPhone clock
+        height: calc(5.625rem + env(safe-area-inset-top));
+        box-sizing: border-box;
         z-index: 1001;
         margin: 0;
-        padding: 0;
+        padding: env(safe-area-inset-top) 0 0;
 
         a {
-            display: block;
-            // Same size and lettering as the Menu tab, reaching up behind the
-            // iPhone battery with the lettering just below it
-            padding: calc(0.95rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 0.95rem 1.1rem;
+            // Fill the bar's height so the whole right end is tappable
+            display: flex;
+            align-items: center;
+            padding: 0 calc(1.1rem + env(safe-area-inset-right)) 0 1.1rem;
             font-family: $font-body;
             font-size: 0.8rem;
             line-height: 1.2;
