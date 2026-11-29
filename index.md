@@ -67,7 +67,7 @@ sections:
         <div class="text-content">
             <h1>Current Projects</h1>
 
-            <p>I have projects completed or nearly completed:</p>
+            <p>I have projects completed or nearly completed, and am currently seeking representation:</p>
             
             <p><i>Wonderwood</i>: a short feminist gothic novel about Brit, who leaves her groom on their wedding day and becomes a nanny for ethereal, sprite-like children at the country mansion that gives the book its name. After Brit encourages the children to break rules and play with time and responsibility, she finds herself caught up in their games when they use her tricks against her, and to their own ends. For fans of Carmen Maria Machado, Ottessa Moshfegh and Mariana Enriquez.</p>
             
@@ -75,8 +75,6 @@ sections:
             
             <p><i>Time Only Goes One Way</i>: this novel follows a dissatisfied mother-of-two who at nineteen started a globally beloved children’s book series, and who now, aged 39, returns to the woods where she found her original inspiration, seeking a new story. A metatextual story for fans of Katie Kitamura’s <i>Audition</i>, Lisa Halliday’s <i>Asymmetry</i> and Ian McEwan’s <i>Atonement</i>, it plays with children’s literature, fairytale, autofiction, nature writing and true crime, exploring – and subverting – the trauma plot.</p>
 
-            <p>I am currently seeking representation.</p>
-            
             <p>I'm also writing an autofictional novel about monogamy.</p>
         </div>
         <div class="image-content">
