@@ -284,20 +284,38 @@ img {
     padding: 2rem;
     margin-bottom: 1rem;
 
-    // Unlike the main nav bar, keep the "← Home" link on phones and touch
-    // screens, but let it scroll away with the page instead of staying pinned
-    @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
-        display: block;
-        position: absolute;
-        padding-top: calc(2rem + env(safe-area-inset-top));
-        padding-left: calc(2rem + env(safe-area-inset-left));
-    }
-
     a {
         color: $color-light;
         text-decoration: none;
         &:hover {
             text-decoration: underline;
+        }
+    }
+
+    // On phones and touch screens, show "← Home" as a small tab in the
+    // top-right corner, matching the home page's Menu tab, which sits at the
+    // top of the page and scrolls away with it
+    @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
+        display: block;
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: auto;
+        width: auto;
+        z-index: 1001;
+        margin: 0;
+        padding: 0;
+        border-radius: 0 0 0 4px;
+
+        a {
+            display: block;
+            // Same size and lettering as the Menu tab, reaching up behind the
+            // iPhone battery with the lettering just below it
+            padding: calc(0.95rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 0.95rem 1.1rem;
+            font-family: $font-body;
+            font-size: 0.8rem;
+            line-height: normal;
+            letter-spacing: 0.12em;
         }
     }
 }
