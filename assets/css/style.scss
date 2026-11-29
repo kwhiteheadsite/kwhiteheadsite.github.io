@@ -288,6 +288,12 @@ img {
 .page-nav {
     padding: 2rem;
     margin-bottom: 1rem;
+
+    // Unlike the main nav bar, keep the "← Home" link on phones and touch screens
+    @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
+        display: block;
+    }
+
     a {
         color: $color-light;
         text-decoration: none;
