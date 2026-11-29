@@ -171,6 +171,11 @@ nav {
             outline: 2px solid $color-light;
             outline-offset: -4px;
         }
+
+        // While the menu is open, pin "Close" in place along with the menu
+        &[aria-expanded="true"] {
+            position: fixed;
+        }
     }
 }
 
