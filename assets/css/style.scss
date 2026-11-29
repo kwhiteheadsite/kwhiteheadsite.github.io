@@ -143,22 +143,22 @@ nav {
     }
 }
 
-// Phone menu: a small "MENU" tab in the top-right corner, lettered like the
-// desktop nav, opens the nav bar as a stacked list dropping down from the top
+// Phone menu: a small "MENU" tab in the top-left corner of the page, lettered
+// like the desktop nav, opens the nav bar as a stacked list dropping down from
+// the top. It sits at the top of the page and scrolls away with it
 .menu-toggle {
     display: none;
 
     @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
         display: block;
-        position: fixed;
+        position: absolute;
         top: 0;
-        right: 0;
+        left: 0;
         z-index: 1001;
-        // Stretch up behind the iPhone clock and battery so the tab stays tucked
-        // into the corner instead of showing page text scrolling above it
-        padding: calc(0.95rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 0.95rem 1.1rem;
+        // Reach up behind the iPhone clock, with the lettering just below it
+        padding: calc(0.95rem + env(safe-area-inset-top)) 1.1rem 0.95rem calc(2rem + env(safe-area-inset-left));
         border: none;
-        border-radius: 0 0 0 4px;
+        border-radius: 0 0 4px 0;
         background: $color-accent;
         color: $color-light;
         font-family: $font-body;
