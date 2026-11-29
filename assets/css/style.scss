@@ -307,29 +307,28 @@ section {
     max-width: 34em;
 }
 
-// Current Projects: the Polaroid photo becomes the section's background on
-// wider screens, with the text sitting on the painted wallpaper to the left
-// of the Polaroid. The bottom of the photo fades into the page colour.
-@media (min-width: $breakpoint-mobile) and (any-pointer: fine) {
-    .wallpaper {
-        background:
-            linear-gradient(to bottom, rgba($color-light, 0) 55%, $color-light 100%) top / 100% 75vw no-repeat,
-            url("../images/polaroid.jpg") right top / 100% auto no-repeat,
-            $color-light;
+// Current Projects: the Polaroid photo is the section's background, with the
+// text sitting on the painted wallpaper to the left of the Polaroid.
+// The photo always covers the whole section, anchored to its left edge, so on
+// narrower screens it zooms in and the Polaroid is pushed off the right edge
+// rather than the text running onto plain page colour.
+.wallpaper {
+    background: url("../images/polaroid.jpg") left center / cover no-repeat, $color-light;
 
-        .section-content {
-            grid-template-columns: 1fr;
-        }
+    .section-content {
+        grid-template-columns: 1fr;
+    }
 
+    .image-content {
+        display: none;
+    }
+
+    @media (min-width: $breakpoint-mobile) {
         .text-content {
-            // Keep the text clear of the Polaroid, which starts ~61% across.
-            // The text starts at the centred container's left edge
+            // Keep the text clear of the Polaroid, which never starts less than
+            // ~61% across. The text starts at the centred container's left edge
             // (4rem, or half the space left over beside the 1200px container).
             max-width: min(46rem, calc(57vw - max(4rem, 50vw - 37.5rem)));
-        }
-
-        .image-content {
-            display: none;
         }
     }
 }
