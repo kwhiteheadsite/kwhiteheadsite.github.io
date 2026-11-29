@@ -24,14 +24,6 @@ sections:
             <h1 class="main-title">Katy Whitehead</h1>
             <h1>Writer and Editor</h1>
             <p class="intro">Katy Whitehead is a writer based in London. Her work has appeared in Granta, Electric Literature and The Audacity.</p>
-            <div class="home-links">
-                <p><a href="#writing">Writing</a></p>
-                <p><a href="#projects">Current Projects</a></p>
-                <p><a href="#prizes">Prizes &amp; Recognition</a></p>
-                <p><a href="#editing">Editing</a></p>
-                <p><a href="#testimonials">Testimonials</a></p>
-                <p><a href="#contact">Contact</a></p>
-            </div>
         </div>
         <div class="image-content">
             <img src="assets/images/KatyWhitehead090925-11.jpg" alt="A woman with brown hair and glasses smiles slightly at the camera. She's wearing a dark blue sweater with a yellow sun design on the chest and a pattern of pink flowers on the sleeves. The background is blurred, showing a field of dry grasses and trees.">
