@@ -322,8 +322,10 @@ section {
         }
 
         .text-content {
-            // Keep the text clear of the Polaroid, which starts ~61% across
-            max-width: min(calc(56vw - 4rem), 46rem);
+            // Keep the text clear of the Polaroid, which starts ~61% across.
+            // The text starts at the centred container's left edge
+            // (4rem, or half the space left over beside the 1200px container).
+            max-width: min(46rem, calc(57vw - max(4rem, 50vw - 37.5rem)));
         }
 
         .image-content {
