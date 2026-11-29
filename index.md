@@ -49,9 +49,9 @@ sections:
         <div class="text-content">
             <h1>Writing</h1>
             
-            <p>My essays blend cultural criticism and personal memoir, with reflections on parenthood and contemporary entertainment, finding the strange in the everyday.</p>
+            <p>My essays blend cultural criticism and personal memoir with reflections on parenthood and contemporary entertainment, finding the strange in the everyday.</p>
 
-            <p>My fiction – novels and short stories – explores private psychology, obsessions and desire, asking who decides how much we are allowed to want.</p>
+            <p>My fiction – novels and short stories – explores private psychology, obsessions and desire, asking how much we are allowed to want and who decides.</p>
 
             <ul>
                 <li><a href="https://electricliterature.com/what-sally-rooneys-fiction-illuminates-about-real-life-marriage/">Watching Normal People</a> on Electric Literature (July 2026)</li>
@@ -99,10 +99,10 @@ sections:
             <div class="group">
                 <h2>2026</h2>
                 <ul>
-                    <li>“Sea, Star, Tree” – L’Esprit Literary Review Clarissa Dalloway Prize – Longlist</li>
+                    <li>“The Rocks” – Mslexia Short Story Prize – Longlist</li>
                     <li>Strange Pilgrims Prize – Longlist</li>
                     <li>“The Snip” – London Magazine Short Story Prize – Longlist</li>
-                    <li>“The Rocks” – Mslexia Short Story Prize – Longlist</li>
+                    <li>“Sea, Star, Tree” – L’Esprit Literary Review Clarissa Dalloway Prize – Longlist</li>
                 </ul>
             </div>
 
@@ -123,7 +123,7 @@ sections:
             <div class="group">
                 <h2>2022</h2>
                 <ul>
-                    <li>“Look for The Light” – Bridport Short Story Prize – Shortlist</li>
+                    <li>“Look for the Light” – Bridport Short Story Prize – Shortlist</li>
                 </ul>
             </div>
 
