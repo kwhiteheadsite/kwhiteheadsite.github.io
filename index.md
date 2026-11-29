@@ -23,7 +23,7 @@ sections:
         <div class="text-content">
             <h1 class="main-title">Katy Whitehead</h1>
             <h1>Writer and Editor</h1>
-            <p class="intro">I'm a writer based in London. My work has appeared in Granta, Electric Literature and The Audacity.</p>
+            <p class="intro">Katy Whitehead is a writer based in London. Her work has appeared in Granta, Electric Literature and The Audacity.</p>
             <div class="home-links">
                 <p><a href="#writing">Writing</a></p>
                 <p><a href="#projects">Current Projects</a></p>
