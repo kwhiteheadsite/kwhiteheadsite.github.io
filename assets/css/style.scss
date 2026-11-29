@@ -305,6 +305,15 @@ section {
 .wallpaper {
     background: url("../images/polaroid.jpg") left center / cover no-repeat, $color-light;
 
+    // On phones the zoomed-in photo is mostly the darker blue paint, so lay a
+    // cream wash over it to keep the dark text readable
+    @media (max-width: $breakpoint-mobile) {
+        background:
+            linear-gradient(rgba($color-light, 0.4), rgba($color-light, 0.4)),
+            url("../images/polaroid.jpg") left center / cover no-repeat,
+            $color-light;
+    }
+
     .section-content {
         grid-template-columns: 1fr;
     }
