@@ -77,7 +77,7 @@ sections:
 
             <p>I am currently seeking representation.</p>
             
-            <p>I'm currently writing an autofictional novel about monogamy.</p>
+            <p>I'm also writing an autofictional novel about monogamy.</p>
         </div>
         <div class="image-content">
             <img src="assets/images/polaroid.jpg" alt="A Polaroid photo resting on a canvas painted in soft blues and creams. In it, a smiling man with curly hair holds a baby in a blue romper, who sits on a desk beside a computer and an angled black lamp and looks up at her.">
