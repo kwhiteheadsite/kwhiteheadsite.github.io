@@ -155,8 +155,9 @@ nav {
         top: 0;
         right: 0;
         z-index: 1001;
-        // Reach up behind the iPhone battery, with the lettering just below it
-        padding: calc(0.95rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 0.95rem 1.1rem;
+        // Reach up behind the iPhone battery. The tab is as tall as the essay
+        // page's Home bar, so "Menu" lines up with "← Home" there
+        padding: calc(2.3325rem + env(safe-area-inset-top)) calc(1.1rem + env(safe-area-inset-right)) 2.3325rem 1.1rem;
         border: none;
         border-radius: 0 0 0 4px;
         background: $color-accent;
@@ -183,7 +184,7 @@ nav {
 @media (max-width: $breakpoint-mobile), (any-pointer: coarse) {
     .site-nav.is-open {
         display: block;
-        padding: calc(3.5rem + env(safe-area-inset-top)) calc(2rem + env(safe-area-inset-right)) 1.5rem calc(2rem + env(safe-area-inset-left));
+        padding: calc(5.625rem + env(safe-area-inset-top)) calc(2rem + env(safe-area-inset-right)) 1.5rem calc(2rem + env(safe-area-inset-left));
         box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
 
         ul {
