@@ -74,7 +74,7 @@ sections:
             <p>I'm also writing an autofictional novel about monogamy.</p>
         </div>
         <div class="image-content">
-            <img src="assets/images/polaroid.jpg" alt="A Polaroid photo resting on a canvas painted in soft blues and creams. In it, a smiling man with curly hair holds a baby in a blue romper, who sits on a desk beside a computer and an angled black lamp and looks up at her.">
+            <img src="assets/images/polaroid.jpg" alt="A Polaroid photo resting on a canvas painted in soft blues and creams. In it, a smiling man with curly hair holds a baby in a blue romper, who sits on a desk beside a computer and an angled black lamp and looks up at him.">
         </div>
     </div>
 </section>
@@ -176,11 +176,9 @@ sections:
             <p>I was previously Commissioning Editor at 4th Estate, where I worked on a range of literary fiction and non-fiction, acquiring books by Lena Dunham, creator of HBO's <i>Girls</i>, and National Book Award longlistee T. Geronimo Johnson, among others.</p>
             <p>In 2023, I helped launch the short fiction site, <a href="https://cosmorama.site/">Cosmorama</a>, as Editor in Chief.</p>
             <p>I work as a reader for <a href="https://literaryconsultancy.co.uk/">The Literary Consultancy</a>, the UK's longest-established editorial consultancy, where I am also on the editorial committee.</p>
-            <p>I read widely across genres, and pride myself on meeting the writer wherever they are at.</>
-        </div>
+            <p>I read widely across genres, and pride myself on meeting the writer wherever they are at.</p>
         <div class="image-content">
-            <img src="assets/images/KatyWhitehead090925-01.jpg" alt="A headshot of a smiling woman with glasses and brown hair, wearing a colorful, patterned shirt with floral and leopard print designs. She is outdoors in front of tall, dry grasses. The lighting is bright, with sunlight catching the top of her hair.">
-        </div>
+            <img src="assets/images/KatyWhitehead090925-01.jpg" alt="A headshot of a smiling woman with glasses and brown hair, wearing a colorful, patterned shirt with floral and leopard print designs. She is outdoors in front of tall, dry grasses. The lighting is bright, with sunlight catching the top of her hair."
     </div>
 </section>
 
