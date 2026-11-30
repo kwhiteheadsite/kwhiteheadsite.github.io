@@ -88,7 +88,7 @@ sections:
                 <h2>2026</h2>
                 <ul>
                     <li>“The Rocks” – Mslexia Short Story Prize – Longlist</li>
-                    <li>Strange Pilgrims Prize – Longlist</li>
+                    <li>"Bedtime Stories for Cyborg Girls" – Strange Pilgrims Prize – Longlist</li>
                     <li>“The Snip” – London Magazine Short Story Prize – Longlist</li>
                     <li>“Sea, Star, Tree” – L’Esprit Literary Review Clarissa Dalloway Prize – Longlist</li>
                 </ul>
@@ -176,8 +176,7 @@ sections:
             <p>I was previously Commissioning Editor at 4th Estate, where I worked on a range of literary fiction and non-fiction, acquiring books by Lena Dunham, creator of HBO's <i>Girls</i>, and National Book Award longlistee T. Geronimo Johnson, among others.</p>
             <p>In 2023, I helped launch the short fiction site, <a href="https://cosmorama.site/">Cosmorama</a>, as Editor in Chief.</p>
             <p>I work as a reader for <a href="https://literaryconsultancy.co.uk/">The Literary Consultancy</a>, the UK's longest-established editorial consultancy, where I am also on the editorial committee.</p>
-            <p>I read widely across genres, and pride myself on meeting the writer wherever they are at.</p>
-            <p>I am currently taking a break from freelance editorial work.</p>
+            <p>I read widely across genres, and pride myself on meeting the writer wherever they are at.</>
         </div>
         <div class="image-content">
             <img src="assets/images/KatyWhitehead090925-01.jpg" alt="A headshot of a smiling woman with glasses and brown hair, wearing a colorful, patterned shirt with floral and leopard print designs. She is outdoors in front of tall, dry grasses. The lighting is bright, with sunlight catching the top of her hair.">
