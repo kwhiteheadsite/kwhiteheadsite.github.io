@@ -91,6 +91,7 @@ sections:
                     <li>“Bedtime Stories for Cyborg Girls” – Strange Pilgrims Prize – Longlist</li>
                     <li>“The Snip” – London Magazine Short Story Prize – Longlist</li>
                     <li>“Sea, Star, Tree” – L’Esprit Literary Review Clarissa Dalloway Prize – Longlist</li>
+                    <li>“Twinned with QuAavikhar” – American Short(er) Fiction Contest – Semi-Finalist</li>
                 </ul>
             </div>
 
