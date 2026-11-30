@@ -88,7 +88,7 @@ sections:
                 <h2>2026</h2>
                 <ul>
                     <li>“The Rocks” – Mslexia Short Story Prize – Longlist</li>
-                    <li>"Bedtime Stories for Cyborg Girls" – Strange Pilgrims Prize – Longlist</li>
+                    <li>“Bedtime Stories for Cyborg Girls” – Strange Pilgrims Prize – Longlist</li>
                     <li>“The Snip” – London Magazine Short Story Prize – Longlist</li>
                     <li>“Sea, Star, Tree” – L’Esprit Literary Review Clarissa Dalloway Prize – Longlist</li>
                 </ul>
@@ -179,7 +179,8 @@ sections:
             <p>I read widely across genres, and pride myself on meeting the writer wherever they are at.</p>
         </div>
         <div class="image-content">
-            <img src="assets/images/KatyWhitehead090925-01.jpg" alt="A headshot of a smiling woman with glasses and brown hair, wearing a colorful, patterned shirt with floral and leopard print designs. She is outdoors in front of tall, dry grasses. The lighting is bright, with sunlight catching the top of her hair."
+            <img src="assets/images/KatyWhitehead090925-01.jpg" alt="A headshot of a smiling woman with glasses and brown hair, wearing a colorful, patterned shirt with floral and leopard print designs. She is outdoors in front of tall, dry grasses. The lighting is bright, with sunlight catching the top of her hair.">
+        </div>
     </div>
 </section>
 
