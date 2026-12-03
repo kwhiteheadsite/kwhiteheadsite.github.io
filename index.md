@@ -42,11 +42,11 @@ sections:
             <h1>Writing</h1>
 
             <ul>
-                <li><a href="https://electricliterature.com/what-sally-rooneys-fiction-illuminates-about-real-life-marriage/">Watching Normal People</a> on Electric Literature (July 2026)</li>
-                <li><a href="https://dirt.fyi/article/2026/05/agony-and-the-planet-grew-hotter">Agony / And the Planet Grew Hotter</a> on dirt.fyi (May 2026)</li>
+                <li><a href="https://electricliterature.com/what-sally-rooneys-fiction-illuminates-about-real-life-marriage/">Watching Normal People</a> in Electric Literature (July 2026)</li>
+                <li><a href="https://dirt.fyi/article/2026/05/agony-and-the-planet-grew-hotter">Agony / And the Planet Grew Hotter</a> in Dirt.fyi (May 2026)</li>
                 <li>For Graywolf Press' Graywolf Lab <a href="https://graywolflab.org/2025/11/14/escaping-the-family/">I wrote about escape rooms</a> (November 2025)</li>
                 <li><a href="/a-quarter-tab-of-loss/">A Quarter Tab of Loss</a>, originally published on Roxane Gay's Substack, <a href="https://audacity.substack.com/p/a-quarter-tab-of-loss">The Audacity</a> (October 2024)</li>
-                <li><a href="https://granta.com/kidzania/">Kidzania</a> on Granta (January 2020)</li>
+                <li><a href="https://granta.com/kidzania/">Kidzania</a> in Granta (online edition) (January 2020)</li>
             </ul>
             <p>To keep up to date about new writing please follow me on <a href="https://substack.com/@katynophone">Substack</a> or Instagram <a href="https://www.instagram.com/katywhiteheadwriter/">@katywhiteheadwriter</a>.</p>
 
